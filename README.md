@@ -1,16 +1,44 @@
- Hi there 👋
+ # 👋 Hi, I'm Carlos Aguiñaga
 
-<!--
-**up250083acd/up250083acd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Information Technology & Digital Innovation Engineering Student  
+🎓 Universidad Politécnica de Aguascalientes  
+🚀 Passionate about Software Development, Networking & Cybersecurity  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 About Me
+
+- 🌱 Currently learning:
+  - Python
+  - SQL
+  - C++
+  - Cisco Networking
+  - Cybersecurity
+
+- 🖥️ Interested in:
+  - Backend Development
+  - Networking
+  - IT Infrastructure
+  - Automation
+  - Hardware & PC Building
+
+- 🎯 Goal:
+  Become a professional Software & IT Engineer and build impactful technology projects.
+
+---
+
+## 🛠️ Technologies & Tools
+
+| Languages | Networking | Tools |
+|---|---|---|
+| Python | Cisco | Git |
+| SQL | VLANs | GitHub |
+| C++ | Routing & Switching | VS Code |
+| HTML/CSS | Packet Tracer | Linux |
+
+---
+
+## 📊 GitHub Stats
+
+```txt
+Coming soon...
